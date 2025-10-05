@@ -1,0 +1,80 @@
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+jspm_packages/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# npm cache directories
+.npm/
+.yarn-cache/
+
+# VSCode settings
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Operating system files
+Thumbs.db
+
+# React files
+.cache/
+.next/
+out/
+public/
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output/
+
+# Parcel cache
+.cache/
+
+# Optional eslint cache
+.eslintcache
+
+# Yarn Integrity file
+.yarn-integrity
+
+# REPL history
+.node_repl_history
+
+# Compiled JavaScript files (if emitting .js files side by side with .ts sources)
+*.js
+*.jsx
+*.js.map
+*.jsx.map
+
+# Compiled declaration files
+*.d.ts
+
+# Temporary files
+tmp/
+temp/

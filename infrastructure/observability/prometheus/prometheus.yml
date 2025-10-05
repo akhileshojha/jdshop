@@ -1,0 +1,31 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  # Prometheus itself
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['prometheus:9090']
+
+  # Backend microservices (you can expose metrics endpoint in each service)
+  - job_name: 'auth-service'
+    static_configs:
+      - targets: ['auth-service:8080']
+
+  - job_name: 'product-service'
+    static_configs:
+      - targets: ['product-service:8081']
+
+  - job_name: 'order-service'
+    static_configs:
+      - targets: ['order-service:8082']
+
+  - job_name: 'payment-service'
+    static_configs:
+      - targets: ['payment-service:8083']
+
+  # Node exporter for system metrics (optional if you want host/container stats)
+  - job_name: 'node'
+    static_configs:
+      - targets: ['node-exporter:9100']

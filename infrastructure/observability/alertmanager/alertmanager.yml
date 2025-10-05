@@ -1,0 +1,9 @@
+global:
+  resolve_timeout: 5m
+
+route:
+  receiver: 'null'
+  repeat_interval: 1h
+
+receivers:
+  - name: 'null'
